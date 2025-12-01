@@ -1,0 +1,7 @@
+{
+  "n_runs": 50000,
+  "base_seed": 0,
+  "total_time_sec": 727.4201736450195,
+  "csv": "data/final_50k_early\\dataset_final_50000.csv",
+  "jsonl": "data/final_50k_early\\dataset_final_50000.jsonl"
+}

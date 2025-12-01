@@ -1,0 +1,29 @@
+# sim/lifecycle.py
+
+from copy import deepcopy
+from ..models.replicator import Replicator as _Rep
+
+
+def timestep(population, species, envs, rng, sigma_frac, t, migration_rate, num_patches):
+    """
+    Executes one timestep of evolutionary dynamics:
+        - starvation + baseline death
+        - reproduction (resource-limited)
+        - mutation
+        - species assignment
+        - centroid updating & pruning
+        - migration (spatial)
+
+    Returns:
+        (new_population, births_count)
+    """
+
+    # Get environments by patch
+    # (envs is a dict: patch_id -> Environment)
+
+    # Compute per-patch population sizes
+    pop_by_patch = {}
+    for rep in population:
+        if rep.patch_id not in pop_by_patch:
+            pop_by_patch[rep.patch_id] = 0
+        pop_by_patch[rep.patch_id] += 1

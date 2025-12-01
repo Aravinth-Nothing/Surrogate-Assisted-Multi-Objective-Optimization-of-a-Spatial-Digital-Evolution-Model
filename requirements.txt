@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+tqdm
+# Optional (install if you want XGBoost / LightGBM)
+# xgboost
+# lightgbm

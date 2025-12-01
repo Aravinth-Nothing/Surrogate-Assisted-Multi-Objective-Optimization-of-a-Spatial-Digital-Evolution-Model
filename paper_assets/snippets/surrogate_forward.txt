@@ -1,0 +1,10 @@
+    def forward(self, x: torch.Tensor) -> Tuple[torch.Tensor, torch.Tensor]:
+        h = self.net(x)
+        mu = self.mu_head(h).squeeze(-1)
+        s = self.s_head(h).squeeze(-1)
+        return mu, s
+
+
+def gaussian_nll_loss(y: torch.Tensor, mu: torch.Tensor, s: torch.Tensor) -> torch.Tensor:
+    # s is log variance
+    sigma2 = torch.exp(s) + 1e-6

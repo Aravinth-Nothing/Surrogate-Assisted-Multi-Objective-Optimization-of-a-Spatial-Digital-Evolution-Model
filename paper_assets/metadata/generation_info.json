@@ -1,0 +1,17 @@
+{
+  "generation_date": "2025-11-29T15:40:57.228827",
+  "python_version": "3.14.0",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "seeds": {
+    "numpy": 42,
+    "random": 42
+  },
+  "project_root": "C:\\Users\\Aravinth\\Code\\My Research - Copy",
+  "dpi": 300,
+  "figsize": [
+    6.5,
+    5
+  ],
+  "matplotlib_style": "seaborn-v0_8-darkgrid",
+  "artifacts_dir": "C:\\Users\\Aravinth\\Code\\My Research - Copy\\paper_assets"
+}

@@ -1,0 +1,25 @@
+% Auto-generated hyperparameter table for surrogate ensemble
+\begin{table}[ht]
+\caption{Hyperparameters used for training the heteroskedastic ensemble surrogate.}
+\label{tab:surrogate_hparams}
+\centering
+\scriptsize
+\begin{tabular}{ll}
+\hline
+Parameter & Value \\
+\hline
+Ensemble members & 5 (default K) \\
+Hidden layers & 3 (FC layers) \\
+Hidden widths & 256, 128, 64 \\
+Activation & ReLU \\
+Output heads & $\mu(x)$ and $\log\sigma^2(x)$ \\
+Loss & Heteroskedastic Gaussian NLL \\
+Optimizer & AdamW \\
+Learning rate & 1e-3 \\
+Weight decay & 1e-5 \\
+Batch size & 512 \\
+Epochs & 200 \\
+Normalization & StandardScaler on numeric features \\
+\hline
+\end{tabular}
+\end{table}
